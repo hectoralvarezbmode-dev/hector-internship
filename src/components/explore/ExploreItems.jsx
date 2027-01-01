@@ -159,7 +159,7 @@ const ExploreItems = () => {
         </div>
       )))}
       <div className="col-md-12 text-center">
-        {itemsToShow == nfts.length ? (<div></div>) : (<Link to="" id="loadmore" onClick={loadMore} className="btn-main lead">
+        {itemsToShow == nfts.length ? (<div></div>) : (<Link to="" id="loadmore" onClick={loadMore} className="btn-main lead" data-aos="fade-up" data-aos-easing="ease-in-out" data-aos-duration="700">
           Load more
         </Link>)}
       </div>
