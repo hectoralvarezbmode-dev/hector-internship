@@ -12,6 +12,7 @@ const Author = () => {
   const[authorProfile, setAuthorProfile] = useState([])
   const { id } = useParams()
 //https://us-central1-nft-cloud-functions.cloudfunctions.net/authors?author=73855012
+useEffect(() => {
   async function getAuthor() {
     setSkeleton(true)
     const response = await axios.get(`https://us-central1-nft-cloud-functions.cloudfunctions.net/authors?author=${id}`)
@@ -22,7 +23,6 @@ const Author = () => {
     setSkeleton(false)
   }
 
-  useEffect(() => {
     getAuthor()
   }, [])
 

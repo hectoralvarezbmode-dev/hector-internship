@@ -8,6 +8,7 @@ const ItemDetails = () => {
   const [item, setItem] = useState([])
   const [skeleton, setSkeleton] = useState(false)
 
+  useEffect(() => {
   async function getItemDetails() {
     setSkeleton(true)
     const response = await axios.get(`https://us-central1-nft-cloud-functions.cloudfunctions.net/itemDetails?nftId=${nftId}`)
@@ -15,7 +16,6 @@ const ItemDetails = () => {
     setSkeleton(false)
   }
 
-  useEffect(() => {
     getItemDetails()
     window.scrollTo(0, 0);
   }, []);
