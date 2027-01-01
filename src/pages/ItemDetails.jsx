@@ -18,7 +18,7 @@ const ItemDetails = () => {
 
     getItemDetails()
     window.scrollTo(0, 0);
-  }, []);
+  }, [nftId]);
 
   return  skeleton ?
     (<div id="wrapper">

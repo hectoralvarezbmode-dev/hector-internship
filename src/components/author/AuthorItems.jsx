@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 
-const AuthorItems = ({nfts, skeleton, profile}) => {
+const AuthorItems = ({nfts, skeleton, profile, authorId}) => {
   return (
     <div className="de_tab_content">
       <div className="tab-1">
@@ -65,7 +65,7 @@ const AuthorItems = ({nfts, skeleton, profile}) => {
               <div className="nft__item">
                 <div className="author_list_pp">
                   <Link
-                    to={`/author/${nft.authorId}`}
+                    to={`/author/${authorId}`}
                     data-bs-toggle="tooltip"
                     data-bs-placement="top"
                     title="Creator: Monica Lucas"
@@ -95,7 +95,7 @@ const AuthorItems = ({nfts, skeleton, profile}) => {
                     </div>
                   </div>
 
-                  <Link to={`/item-details/${nft.id}`}>
+                  <Link to={`/item-details/${nft.nftId}`}>
                     <img
                       src={nft.nftImage}
                       className="lazy nft__item_preview"
@@ -104,7 +104,7 @@ const AuthorItems = ({nfts, skeleton, profile}) => {
                   </Link>
                 </div>
                 <div className="nft__item_info">
-                  <Link to={`/item-details?nftID=${nft.id}`}>
+                  <Link to={`/item-details/${nft.nftId}`}>
                     <h4>{nft.title}</h4>
                   </Link>
                   <div className="nft__item_price">{nft.price} ETH</div>

@@ -22,9 +22,8 @@ useEffect(() => {
     console.log(response.data)
     setSkeleton(false)
   }
-
     getAuthor()
-  }, [])
+  }, [id])
 
 
   return (
@@ -77,7 +76,7 @@ useEffect(() => {
 
               <div className="col-md-12">
                 <div className="de_tab tab_simple">
-                  <AuthorItems nfts={authorItems} profile={authorProfile} skeleton={skeleton}/>
+                  <AuthorItems nfts={authorItems} profile={authorProfile} authorId={id} skeleton={skeleton}/>
                 </div>
               </div>
             </div>
