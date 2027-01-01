@@ -31,7 +31,7 @@ const Explore = () => {
 
         <section aria-label="section">
           <div className="container">
-            <div className="row">
+            <div className="row" data-aos="fade" data-aos-easing="ease-in-out" data-aos-duration="700">
               <ExploreItems />
             </div>
           </div>
